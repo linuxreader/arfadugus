@@ -2,16 +2,16 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Productivity</title>
-    <link>https://www.davidwrites.xyz.com/productivity/</link>
+    <link>https://www.davidwrites.xyz/productivity/</link>
     <description>How to Deal With Short Term Discomfort Why having a vision is the key to dealing with short term discomfort.</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <atom:link href="https://www.davidwrites.xyz.com/productivity/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://www.davidwrites.xyz/productivity/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>How to Deal With Short Term Discomfort</title>
-      <link>https://www.davidwrites.xyz.com/productivity/how-to-deal-with-short-term-discomfort/</link>
+      <link>https://www.davidwrites.xyz/productivity/how-to-deal-with-short-term-discomfort/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://www.davidwrites.xyz.com/productivity/how-to-deal-with-short-term-discomfort/</guid>
+      <guid>https://www.davidwrites.xyz/productivity/how-to-deal-with-short-term-discomfort/</guid>
       <description>Why having a vision is the key to dealing with short term discomfort.</description>
     </item>
   </channel>

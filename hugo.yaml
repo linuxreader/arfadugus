@@ -1,4 +1,4 @@
-baseURL: 'https://www.davidwrites.xyz.com/'
+baseURL: 'https://www.davidwrites.xyz/'
 languageCode: 'en-us'
 theme: ["hugo-theme-relearn-9.5.2"]
 publishDir: "docs"

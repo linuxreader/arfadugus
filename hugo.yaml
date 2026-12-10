@@ -1,10 +1,10 @@
-baseURL: 'https://www.davidwrites.xyz/'
+baseURL: 'https://www.arfadugus.com/'
 languageCode: 'en-us'
 theme: ["hugo-theme-relearn-9.5.2"]
 publishDir: "docs"
 
 params:
-  #linktitle: 'David Writes'
+  #linktitle: 'Arfadugus'
   imagesDir: "content/images"
   lightbox: false
   alwaysopen: false
